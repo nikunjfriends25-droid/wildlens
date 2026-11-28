@@ -36,6 +36,51 @@
     "lon": 74.2179
   },
   {
+    "headline": "Anekal police bust inter-State wildlife poaching racket; three arrested, seven elephant tusks seized",
+    "url": "https://www.thehindu.com/news/national/karnataka/anekal-police-bust-inter-state-wildlife-poaching-racket-three-arrested-seven-elephant-tusks-seized/article71755106.ece",
+    "source": "The Hindu",
+    "published": "2026-11-28",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Telangana EAGLE inputs lead to seizure of narcotic substances worth ₹1.75 crore in Nagpur, three detained",
+    "url": "https://www.thehindu.com/news/national/telangana/telangana-eagle-inputs-lead-to-seizure-of-narcotic-substances-worth-175-crore-in-nagpur-three-detained/article71754999.ece",
+    "source": "The Hindu",
+    "published": "2026-11-28",
+    "place_name": "Telangana",
+    "lat": 18.1124,
+    "lon": 79.0193
+  },
+  {
+    "headline": "2 litres of suspected King Cobra venom, 3 big cat skins seized in Maharashtra",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUGpZNlZxY01TaGZnbVE5dVJ4ak8zdzQ5NFRtLVFhaFNfVko4aDkyS3lfZXZBUzdLNXplRGRUNDA2Ym9Xc0pXMHVKMmh6ZUZ3b0VmMFRyMURpWXQzZ2JkSWU0alN2V29Wa0RmM1hNLTkwR3dIeFQ5ZUxFODAzYU1sUmpoT3cySC1kemtDdFh6NXozbHNESzlqOXdhN2xLVXY4MWFfR1V5czlsUURwY0tDWDNINEFQLWc5THhVZzlTb0JVbzZlMURDSmxRejh4MXZIN3BabXlIOXdMN2pkS1FUQTctc3FkRi1lN2tvbkFEZ9IB9AFBVV95cUxPV1kxQmZITFZKSFVJbU40N0J5NzdoQzVEMlRCQXVuaFlSX2pOaWo1YU54bWUzVVBuTUZIQkQ1dWJmcXRzMjd3QVdPdWNTa095Q1lPelF2WWVhQjE4SzlQWmFWYXJ1NHM3V0w3Sjg4S1hoNlpaM0t6N3JKaDA1UFhYX3p2TjVhdWtOdGJTOG5yeGNscmpDZjNzTU12bGs1VE9Pdmh3RjZZZjMyODUwU1FmX2pTb1VWNFJqNXY5UnpsTUFROUhUQmdKazNWVS12Rll6bVJOTlZ4RHFkTThqdDdqUzF2ZDlBWFNfODZUYnQ3M294T3B6?oc=5",
+    "source": "India Today",
+    "published": "2026-11-28",
+    "place_name": "Maharashtra",
+    "lat": 19.7515,
+    "lon": 75.7139
+  },
+  {
+    "headline": "Tiger Shroff's attackers captured in Rajasthan, Mumbai cops seek transit remand",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamQ2MXc5Q29CQk15QVY2U2VBbVBsbHJPanRCZk9EOHFMeUkyY1c0Y2l3S29HeGl1aUtyTV9rX09teFRYUHViTVdaZkFBTWZ5NE1NeVR1UUJmaXpIUmhiQ1lGVFhqSzVrMVpXM3V2VkFHellhanFRVUFveXoxRjlYZFRIcVBrMmQ4?oc=5",
+    "source": "India Today",
+    "published": "2026-11-28",
+    "place_name": "Rajasthan",
+    "lat": 27.0238,
+    "lon": 74.2179
+  },
+  {
+    "headline": "New pink-flowered begonia species discovered in Arunachal Pradesh",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnBCSGNyS1hpVXRuNEhjOU1DY1pneDFMMldleFo0djJrVW1PQkQ2VEFrZUJtNWZiN1l0NkpmT3V5a0pZNTE4UC12RU9Hem8xYUctVGM1NmpTQTZyTkZaQUFPTF9IbHJxMHZhcHREcE42eFNUdmFsVnNTeU1lWVVnZ2cwSFQtOC1LN3ctcXhDZ1hyTEV0R3hoUlczbzFiX3FaS1dSNHBFcE1TbUZCRFE?oc=5",
+    "source": "Inshorts",
+    "published": "2026-11-28",
+    "place_name": "Arunachal Pradesh",
+    "lat": 28.218,
+    "lon": 94.7278
+  },
+  {
     "headline": "For the second time this year, Guindy Children’s Park closed as birds die of suspected flu",
     "url": "https://www.thehindu.com/news/cities/chennai/for-the-second-time-this-year-guindy-childrens-park-closed-as-birds-die-of-suspected-flu/article71749831.ece",
     "source": "The Hindu",
@@ -24226,6 +24271,15 @@
     "place_name": "Maharashtra",
     "lat": 19.7515,
     "lon": 75.7139
+  },
+  {
+    "headline": "Tigers From Bangladesh Are Reportedly Crossing To Sundarbans On Indian Side In Search Of Mates",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNS3huLW9DVW5LenlwTTM5cGxLVDdXall6UDBmMmlORnZZbURuQzA5cTEyM2ttN01ZMGtuelZoY0Q0T1d6ejdMVF9mQ3g4Uy14M0lJdUc2anFpU2V6UW5XR3JMLWlOUGN4dGY4Wk9EbXdvNUJvNXc4c1ROTFpsQTRueTFoZG16ekJxT0RSc2NQYk9SSmh3UnlEdmtDckVtZHFMeng3cWhYOW9iaHRKNTBmb2k1dnFVUThyY2wxLVVJekJ1SUFiWTUxVnRIdG9jQXhPM1VhZS1rLVFBOFNkNWs0cjRMVEhmNEhUVk9xc3FiYWPSAfYBQVVfeXFMTklWOV9HX1hVN0lFNzBuMm9CYmY5T0U0cTJZZ2FLWmJWS045NThhNzNVTHo0dk1EdWJPTDF0UFdMZXAxbXpmTDl4b19uc3pBemp2cF94aXhHS3VBWWVfNzRTcGFEanNVbVBtSU1YTzdVTXJ6a0pyUThYR1ZTUXJud2g4RUNpNjk5M2hiMkt1NkFKVTdWTm9YaEdjMjU1QTdTSGxFa09nUEhJVlJLa0pjWkxJMDVyN0tTclJCSTdoMzIxT2tEZjl4c3lLRjNHR3VMLU5hV3FwcURmYm1Jdk12MF9JYTYta2RqemtTVGdueWtYTEFBeVF3?oc=5",
+    "source": "Indiatimes",
+    "published": "2026-01-24",
+    "place_name": "Sundarbans",
+    "lat": 21.9497,
+    "lon": 88.8806
   },
   {
     "headline": "Reject mining projects in Maharashtra’s Tadoba Andhari Tiger Reserve corridor: Aaditya urges Centre",
