@@ -1,5 +1,59 @@
 [
   {
+    "headline": "Injured wild elephant calf rescued after it separated from herd in Keralam’s Pathanamthitta",
+    "url": "https://www.thehindu.com/news/national/kerala/injured-wild-elephant-calf-rescued-after-it-separated-from-herd-in-keralams-pathanamthitta/article71761374.ece",
+    "source": "The Hindu",
+    "published": "2026-11-30",
+    "place_name": "Pathanamthitta",
+    "lat": 9.2648,
+    "lon": 76.787
+  },
+  {
+    "headline": "Seizure of elephant tusks: Karnataka police carry out searches at Aliyar, Valparai",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/karnataka-police-conduct-searches-at-aliyar-valparai-for-probe-into-seizure-of-elephant-tusks/article71761249.ece",
+    "source": "The Hindu",
+    "published": "2026-11-30",
+    "place_name": "Karnataka",
+    "lat": 15.3173,
+    "lon": 75.7139
+  },
+  {
+    "headline": "Five baby orangutans rescued from Odisha’s Balasore identified as Sumatran species",
+    "url": "https://nenow.in/environment/five-baby-orangutans-rescued-from-odishas-balasore-identified-as-sumatran-species.html",
+    "source": "Northeast Now",
+    "published": "2026-11-30",
+    "place_name": "Balasore",
+    "lat": 21.4934,
+    "lon": 86.9395
+  },
+  {
+    "headline": "Five Odisha-rescued orangutan babies identified as Sumatran species",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGFDSzE0MkhJWHhhSlhMUm9VMXZWYWxIeUFBZEdxQ3BFR0t6X0lqbTlMeHJmTF8tWFRfVE9HZUVGYWVSTjlLdlpLZ1NHMjkyRE4tT0RiSEZta195LVlHalhoam5VOTJDT1JtSFdBcW43T0labWdOOEg5QktrVElySXozRVRmNUNWSWlFUDU3WTNRXzd3bEEtWXhfTy1FRzZUSlNMZ0tTSWlLLTdxRHoyaW0zcHRObHh6RDNQWG0yR2lXMzVh0gHKAUFVX3lxTE15YjY2RVNvcTVpUlpyeHlOR2tqdnA3Z2F0MXptdHFfTktiZkkySkFMSm5LT1J1RFhsOVpyc2NUMVU2R21Gci1jbjIyN0VFNXNVSjZmX3RwNjdoTl83R2dzTjJCekZ4Y3RQU0FfMGNPMFlBWG1hZ1M0bnBIb1Y3R0dJOFpiX2RZeFpMbkV6ajdIS1dib0ZCbUNScGRSbFZkUlI4cmVTYUdweTF4U2tiU3U3Z1QxWTRzRGNqUUg4dHlLQUxUc29MSExMQUE?oc=5",
+    "source": "India Today",
+    "published": "2026-11-30",
+    "place_name": "Odisha",
+    "lat": 20.9517,
+    "lon": 85.0985
+  },
+  {
+    "headline": "From Maharashtra to Andhra Pradesh: A 650 km journey — Tiger ‘Explorer’ reaches NTR district",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc3FqYUJvaHdodlNiWkZpVEdnQmwzQjdvOUhJb0JTazFndVBqRk5PSXRHbVlFWTUwTXl0M01ZQ0tWNy1VdmxJNjFhWjR4anlSQVBPR1hONzV6RGt0c3oxdTJOZUpBWlFaZ29TeDQ3U1pyQnFJZnc5cjlkZjMyc0pocXJNRUtLYWFmR0RYNGFTanQ1YW1VRjF4Rk1CTXNBeU9MNmJoVzdFVS11UFFwZk5zLUROejNhb2JHVW9TbmtoLVRDVTdRaktR?oc=5",
+    "source": "The South First",
+    "published": "2026-11-30",
+    "place_name": "Andhra Pradesh",
+    "lat": 15.9129,
+    "lon": 79.74
+  },
+  {
+    "headline": "New shrub species discovered in Arunachal Pradesh",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZS05RmNjYlFYMUNkYW1YV2Zxcmp6eEpEcHhnYXoxcUZGd29uaUN1cVZZMXk3bll1dmJRdDN5V3JtOGdvZ3I1LW05bS16S0ozZHBDdlU4R0hwc0pfOGkyQVNmb1c4dmt0WlNYQkE5N2NRc09qd0xzNjhjUnIwTGpzSS15Y25PSzBaVDhHT0hJWmNnUFlLNy1lSFFURlQ?oc=5",
+    "source": "Inshorts",
+    "published": "2026-11-30",
+    "place_name": "Arunachal Pradesh",
+    "lat": 28.218,
+    "lon": 94.7278
+  },
+  {
     "headline": "Aquí wins Golden Peacock for best film at IFFI in Goa, Rahma bags Gandhi Medal",
     "url": "https://www.hindustantimes.com/india-news/aqu-wins-golden-peacock-for-best-film-rahma-bags-gandhi-medal-portugal-france-101795893135455.html",
     "source": "Hindustan Times",
@@ -1983,6 +2037,15 @@
     "headline": "Arunachal Pradesh Unveils New Flowering Plant Species",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVRKcU1uVGlWamZpQzBRcTljVlVGcldDdXIyMC1mRFpEbWxkbjZzRjhlN09ScnhhczA2dFMtbFlFS0dOYmVwbkltbHJ2N0pWLXFHSmY4eEtJZ3FSZDJNQ094VXJjOWdFb2E5SVFXT1czMDdhcjM4QjQ3ellLdUdBRURYUlZXMmpHMWtkaHZfaXY3TjZCR0s5LUZpa0MwbHPSAaIBQVVfeXFMT3JHNzdoNTFtdmdERUhjWFF4OWhyUUk1WWZ4aGdCcFFTYTJnWkFBUW1YMTFISzZqUFBWQW9PUnZ6STJBUlRCdHdGWklTX0ZWaEFYdHgzWU5zTG9DLWt5RW1LMUlTZ2ZsdEkzcGJRX25fLUFiZ3lDZ00xa2kzdGFVNGpmWEdSSFlzV25LNXBLWlI2SzUydEsxZkUzRk01V1VzNFFB?oc=5",
     "source": "Rediff",
+    "published": "2026-11-13",
+    "place_name": "Arunachal Pradesh",
+    "lat": 28.218,
+    "lon": 94.7278
+  },
+  {
+    "headline": "Five new diminutive horned frog species discovered in Arunachal Pradesh",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTEMxY3BOZUtkeDdfZ3prMTRabm5ib1VFZmtaV0ZuOWhUZi1kZjJtOFZSSkZxZ19ubHhKTlYtejBSLW52UVlTWHZFaDBaaXA2OGhIUzd3ZkRaU2E4TjRjRU1VbU5PUGFtTWZfZVFKWUtHaDY2Q2E3ejBCYUNkNFlFeWlsV2ZIMjZHWnFuSmU5Um54MkhvMUpTdHF4aFMzcDJDdUo5dDRMTjAtOENNUFhzb0o4djJmQlZMV2w1eXlmTUNpbWF4NXJIX2otREtITWkxV2c00gHaAUFVX3lxTE5zblNjcHFoSUc5bWZTQkdmZWdJc3VaZ0ttQUNoUHloc2lJYS1vZ3NYbGpybTBQX0ZLbG5STFVYNnpTcDh3UmVQc1c1N1dUSTgwYU9xb2Z2N0haZDR6ZDYwMjJEN1l4NW5LdnZCRHQtaGNDeW9oS0gwR3RPS296S0x0bTV2cG9JMG44Zm0tS2JWbkFxaDA4c2FSWUFnOXdQQkRNYmNPa2FqSzFraHdvTzU3LWNKLXc4V21HZ1Nrd1dhR0NUN2o3R1JIZEhkSGk5RXRHNXNmbERWOTFB?oc=5",
+    "source": "The Hindu",
     "published": "2026-11-13",
     "place_name": "Arunachal Pradesh",
     "lat": 28.218,
@@ -20842,6 +20905,15 @@
     "place_name": "Karnataka",
     "lat": 15.3173,
     "lon": 75.7139
+  },
+  {
+    "headline": "Meet Pushparaj: The prince of Maharashtra's Tadoba Andhari Tiger Reserve",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVM0Y1loYmNVRkhULVJLN1RKbmJzUVpCUnpfLVRiemdsZzJueEZCRFZIeV9mRjd5Zlkwb0p4SEN1a205TGJzSVRmYjBsT1hWbUotN0o2YVJfUjhsX1VyQUNnZEpjZmpIVnlQRjg3dzE4Z2RiTzNIWXJuQS0wNUpYcVJXUi1kVkoySlJMTFhrTlFEZnZUVkJuQlluWHBiLWxXN2x3ZDhfaU0zQi1SQ0o4?oc=5",
+    "source": "Khaleej Times",
+    "published": "2026-06-16",
+    "place_name": "Tadoba Andhari Tiger Reserve",
+    "lat": 20.2167,
+    "lon": 79.3167
   },
   {
     "headline": "Mining project overlaps wildlife corridor, ignites debate",
