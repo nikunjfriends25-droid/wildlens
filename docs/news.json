@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Striped, spotted, at large: The journey of a tiger prowling streets of Chennai",
+    "url": "https://www.hindustantimes.com/india-news/striped-spotted-at-large-the-journey-of-a-tiger-prowling-streets-of-chennai-101796777478399.html",
+    "source": "Hindustan Times",
+    "published": "2026-12-09",
+    "place_name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  {
     "headline": "56-year-old man killed in wild elephant attack at Valparai along Keralam-Tamil Nadu border",
     "url": "https://www.thehindu.com/news/national/kerala/56-year-old-man-killed-in-wild-elephant-attack-at-valparai-along-keralam-tamil-nadu-border/article71790101.ece",
     "source": "The Hindu",
@@ -178,6 +187,51 @@
     "place_name": "Himachal",
     "lat": 31.1048,
     "lon": 77.1734
+  },
+  {
+    "headline": "PETA India and CUPA donate mechanical elephant to temple in Ramanagara",
+    "url": "https://www.thehindu.com/news/national/karnataka/peta-india-and-cupa-donate-mechanical-elephant-to-temple-in-ramanagara/article71792823.ece",
+    "source": "The Hindu",
+    "published": "2026-12-08",
+    "place_name": "Ramanagara",
+    "lat": 12.7157,
+    "lon": 77.2801
+  },
+  {
+    "headline": "Live: Tamil Nadu top cop in Vandalur as man-eating tiger frustrates capture efforts",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HUzFJX3hsX1kzYkxWdEpFOGJFQVBGak5pTDM3ZXNRb0YxVElzN3VSU0N0NVYxeXc4Q0xuR1V1YmM0M0Z5eUc3V0hIMmhvc3BLdTg3cXgzSVpFUG5xVHM1ZTJ2dXVWUlRmZ2hIaw?oc=5",
+    "source": "India Today",
+    "published": "2026-12-08",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Tiger T37 is on the run again, Tamil Nadu scrambles to track it - India Today",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVNQaGRNRUpDSVh1bVVTZmNNWEpNeGxUNUFDRk42Q2kySUN5LWY0SU9CSk9KRzhVbWsxMWRaSkFPWWtMcGM1Y0NyWk93dUlKV0Q0TnZsS3FsX1kyOEJDQ0VhMDlpR184THpUZkR3ZUd5SG5fU3phTU80VmJ5enZub2Zfd084UG9kUUVmNXdxbzdZRmdadkxpTjRFRTJjN1hVZzRDcFNMZ3ZOdWtiSFJlR1g5WHRKMDRxVlNBN3pwNmVuLWpvb1HSAcsBQVVfeXFMT2xmelgwMGFaSmRJUVd2bUpUTWJZWEdUYXdYcktvNEhMUFo4WmkzNHIybUM3QTdZLVNycUVwV0pxdmkxUVo2Nkd1czBnQmVnNHZiZzRqYzhpMzNCd1paeTNibVBQRE9PWjdDZjlPd3ZLQlJvc1VvdDFMaWtLbGpWSGt3cHdCMW80ZkJ3YWpEVkxoemdrcUNyM1hmN0VUenRRNFROTHJSTFRFcjFOZ19zYTFZbkJibTZaOUd4bVJmMUo2dE9jd0s4S0wzR0k?oc=5",
+    "source": "India Today",
+    "published": "2026-12-08",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Thermal drones, cages, NSG commandos: Inside Tamil Nadu's hunt for man-eating tiger",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYZ1NUSGJDYnV4UDVsWDBibW1PTFlSRmJmUFlrNVZhVTQ5VVFVajQwYUtDMWRzMEg2VHI0MXdTMmdETGlxdnRHTTBIYzJMbGxSRVpaSHhMNGN6QW1QaEhCX0lRSGc4bXJGMURBaGppRQ?oc=5",
+    "source": "India Today",
+    "published": "2026-12-08",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Leopard Found Dead Near Panna Tiger Reserve, Weeks After a Tigress Died in a Wire Snare",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTC1pZmlZemVMdlVERHY0bzhkc1VJOUxMdnMzbEU5RmxIMnV4Wk55b0lNcjFtQ0p6NmNKeG9qeGxIM0pnZEVPWXVQdTFRZDE2WWhsR3paTVdTQ3BvbFk5SjhZRVBzRzFCVU5UQjliZTVQWUpCRzVYVnF5WXBscWZQZFM4bktiV2JWMW9jNDlzcDBPUjVDeDhvdzAxZFN6b29QallWb001NElRM3p0MS1wVGRqX2ZSRWxMNFQ4YzhiUXdzTC1HUDZ0QlJ6My16TDZOZ194RG1n?oc=5",
+    "source": "Nature World News",
+    "published": "2026-12-08",
+    "place_name": "Panna Tiger Reserve",
+    "lat": 24.7333,
+    "lon": 80.0
   },
   {
     "headline": "Six people killed after car crashes into hill near Nagarjunasagar dam in Andhra",
@@ -30283,6 +30337,15 @@
     "place_name": "Maharashtra",
     "lat": 19.7515,
     "lon": 75.7139
+  },
+  {
+    "headline": "Tamil Nadu To Use AI Alerts To Protect Elephants From Being Hit By Trains",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWFkRUxNaVJ6R0oyS3RXNE5XQ0ZmMG9QYlJEbFFucFVoMlI3anRDV2N2YklEaC1tVC0taUJvbUx3WVpJVVJmUS1sOEhlOFJPcUUzUktZTllmQ3oxUEFKTHJSVkVib2loN1ctTkFQRXRJbFpTdDQyczJVbU5TNnhnaGVWeEdyQW10Z3VkYTc2V3hqTktZQjZ1TkltNUxrYnBRQnlIQ3BpakxfT1kyVnpqM1piNnc0Qmlzb2fSAcIBQVVfeXFMT0IxcExmZlpsTTkwRy1WdmVtaDRSX3M3MVRMdEhnaVlwNzVKdWtPRUp6bkFzdDJ6aU4wb3FTc1VkeDloOW9XVWIxSVVUWFl3SXdFdzBnanhydXhYNUVtRGMxYTl3MlJ0NTVyWXpnZ0UxU29IcXk2c296bm5aakNBaWw0Zk9oZ0QwNXpZQmJhY2ROX0lEVVA0YlVNVFNxZEhNZlVEMGhoMnk0MVlRRHpKelQzcUlNNXNrd0ZqSlQ3NHVlVFE?oc=5",
+    "source": "NDTV",
+    "published": "2024-11-19",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
   },
   {
     "headline": "Chhattisgarh's human-wildlife conflict: 595 lives lost in 11 years",
