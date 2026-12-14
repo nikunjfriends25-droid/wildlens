@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Elephant death in Karnataka after darting raises concerns in Keralam too",
+    "url": "https://www.thehindu.com/news/national/kerala/elephant-death-in-karnataka-after-darting-raises-concerns-in-keralam-too/article71810637.ece",
+    "source": "The Hindu",
+    "published": "2026-12-14",
+    "place_name": "Karnataka",
+    "lat": 15.3173,
+    "lon": 75.7139
+  },
+  {
     "headline": "Escaped man-eating tiger recaptured alive at Tamil Nadu’s Vandalur zoo",
     "url": "https://timesofindia.indiatimes.com/india/escaped-man-eating-tiger-recaptured-alive-at-tamil-nadus-vandalur-zoo/articleshow/136692099.cms",
     "source": "Times of India",
@@ -61,6 +70,78 @@
     "place_name": "Odisha",
     "lat": 20.9517,
     "lon": 85.0985
+  },
+  {
+    "headline": "Eight Days After Escape From Chennai Zoo, Elusive Tiger Tranquilised and Recaptured",
+    "url": "https://thewire.in/environment/eight-days-later-elusive-tiger-tranquilised-recaptured",
+    "source": "The Wire",
+    "published": "2026-12-13",
+    "place_name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  {
+    "headline": "Karnataka Forest Minister urged to notify Pushpagiri Wildlife Sanctuary expansion to reduce human-elephant conflicts in Malnad region",
+    "url": "https://www.thehindu.com/news/national/karnataka/karnataka-forest-minister-urged-to-notify-pushpagiri-wildlife-sanctuary-expansion-to-reduce-human-elephant-conflicts-in-malnad-region/article71810429.ece",
+    "source": "The Hindu",
+    "published": "2026-12-13",
+    "place_name": "Pushpagiri Wildlife Sanctuary",
+    "lat": 12.5667,
+    "lon": 75.7833
+  },
+  {
+    "headline": "Temple elephants from south Tamil Nadu leave for 48-day rejuvenation camp at Thekkampatti",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/temple-elephants-from-south-tamil-nadu-leave-for-48-day-rejuvenation-camp-at-thekkampatti/article71810421.ece",
+    "source": "The Hindu",
+    "published": "2026-12-13",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Search for tiger T37 continues in Chennai after it evaded capture despite tranquilliser dart",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44eXhMNHlrQ3RTYjFscGpkUl81bl90UlR1eDlSaEd4Tlc0SllXUGJMRlp3MWJqWktEODI3QUFFNy1SVnhGTWM0U0dVZzRIaTRjNjB0djdyS1QxVklRX2JLN3BlSklBRlYtZkt4U1RLNU82UQ?oc=5",
+    "source": "India Today",
+    "published": "2026-12-13",
+    "place_name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  {
+    "headline": "After 9 days on the loose, how Chennai man-eating tiger was captured in 14 minutes",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNHljNVRhR2dCWGJuMUY4MmFET1NOQ0sxRHZFRUZuQkhVR3V0NUZTN2FvWHcyQXd1UUplTGhCZ0Q0cGdQam1IbjJ5TF9hSWxYRmxMUENRUnhTZ2FoaVI1N0FVNjlzZF82dHFnV092bC1uNW5Ibm5vaHpHejhpZjFKSEVwOEFBcW84TkdUdW5od2loTWhWbmRUTWFKd0wzcWdRNXBvX2RXQzhtTllQX1RVX1Q0U2xaUHVwM2RmdGNNNE5SNV9GZEI1YVYyenVmNUlDOE1uQkkybnViVTlsdGd2UdIB5gFBVV95cUxOZ2RkdVBNa0tRUExNRFFCTXBseDVPa3JDSzhjOFBEeXY3U01wSDdNa1o4UnRKLWlobnUwRkNRa2ZTeUNPUGNXcVZ3dFhZenFpYnpEMnlnaHB2R0NpcVVHYy1IR0M5MHNlSWxPT3FjVHZzZ0RocV9QeGZKTy1sVU9fT0NFVUYzY1pBVDJrcWhtQzJkcTl0ZkFxZ0JqUUVPTkIzcHFieEVzRjV4OVBmZlRtTmMwdUpmX25FUlowUG1nN0RpTzA2LVRZa19MdFg5dW5aTUtESUUtLUx1RnRGRE5uOUxkVlVvdw?oc=5",
+    "source": "India Today",
+    "published": "2026-12-13",
+    "place_name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  {
+    "headline": "Karnataka passes Public Property Bill, HC extends stay; Chennai tiger hunt continues",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDNjaW1tRVdMNURwRTNQNzlOU2lUaHpwRTJfRmJJN1ZvNk96dUpyb2c0QXhUeld2MnlzeVJyQTlmVEl5MnByOVFHS3FZNElPREl2WHE4RGY2WWxUa3h6QklDTFB1NXEyME5HazNpdnRkX0xZQnFkcEFEdy1aOG1zSHhOV25hUQ?oc=5",
+    "source": "India Today",
+    "published": "2026-12-13",
+    "place_name": "Karnataka",
+    "lat": 15.3173,
+    "lon": 75.7139
+  },
+  {
+    "headline": "Recaptured Chennai tiger won’t be exhibited in zoo, to remain at rescue centre for life: Forest department official",
+    "url": "https://www.hindustantimes.com/india-news/recaptured-chennai-tiger-t37-won-t-be-exhibited-in-zoo-to-remain-at-rescue-centre-for-life-forest-department-official-101797143710529.html",
+    "source": "Hindustan Times",
+    "published": "2026-12-13",
+    "place_name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  {
+    "headline": "Rajasthan plans a new Rs 30-crore safari park in Ranthambore's Amli forest, where specially designed cage",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdDh4dVdKVW50MUFMWU56aXJFdlVGRUdud0VqajJKZVEwTEZXaGZBck1nekRlRXpWVzJkLXhuQW9OY1NyUUFLSTFSRV93bl9BeUhHQWxzNGw2SzNQZFFpNldBbnNtOWVGNDRWazQ3QlF5bFBzRWpkaGt3WHVJQTl5WFFKN0ZKRWJPa3dNSXZYT1Q1UUdKTWNTeHFNTnYtMXpZbXhSVlE3N3F0V3lZQTg5Mi00TGx0THV1M2ZFem1JcEUxUlRITW1iSjVCQ2JQb3B0MHRlUk9UX2RTeklCWS1yUTRTZTViRTYyWGw0bjJiS2ZLSWhqdWFNNG5LdVlYd0JrSHpVNVRpRnNmUm51cU5FdUlNMnptTDRKcU9QaDQ1bFdKcUtGQXBiQU9mdkRITVFRc0tqNGlLaFFuYTM1RDFHRG94RUxISWpJVEdiM2JQONIB1AJBVV95cUxNeFQ1N2o2N1BocllJWmQzckNTZDQ5ZXlWc0VHd1dSM1hJcExUZTdiUVBVMVRabE9xNGlLVC1xNmFSNzRxakZ1bTN1eGQydDhyOW0zUWRSNkJHNHJsOW1DY3pwV2ctdVpManEyYTZfYm9aRTVMQjNtc0RIVFQtaGVtTDlQMjFJUVU0M0xvZVJ2eldSWTdnZFdyWWRCdDEwQlZIVVdwUDRyS2diVExxRk53bHdRSEZYOF9rekJpRjJFTEFnVHZOSXJPUlNMdkN6cXZHWHpwTDdtVkFtQS1RUnJLRXRxc0pwamdYOFFudEk4YmV3VGtzUXV5bHZYdWV0YjJoRkxlR3E0Q3FycnRiaHoxakxGdlBOaWVEblBlUGxSVU1WV2pJa0ljOE1SUXpaa2x2d0I0aC00TVJjekFQSi01dEFQaVBXY3luamNRbDFpeUNabVl0?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-13",
+    "place_name": "Rajasthan",
+    "lat": 27.0238,
+    "lon": 74.2179
   },
   {
     "headline": "Flamingo Festival to be held across six venues in Tirupati district on January 9-10",
@@ -241,6 +322,15 @@
     "place_name": "Karnataka",
     "lat": 15.3173,
     "lon": 75.7139
+  },
+  {
+    "headline": "Rajasthan To Get A New Leopard Safari: THIS Destination Could Soon Be A Must-Visit For Wildlife Travellers",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc2xyU1B1M0hQYUNQUThLY3JIaVNpd2gyWjZCWjdNV05aWTJ3QnJDODVwYUhKVVRWRnQ5aWpxLTQzcVltUzE5QlgxVVQ1TW9ndHhHSFF4ZDc2dy16VDV3STFLUUY5YmFrdV9xdHE4T0luNFU4aFZjU2F2U2ZYd0Y0TU1EVVFFTEJFajhYZTVlclFjZUNtNkFrbzFSaGxFbUk3dkMzNFUzQ3RmV2hsX1NWbEpyTXRpSU5sVWhUai1jcUNuR1ZfSnNjV2V0RFp2NUZCdlFWYUlFVVV3a3J6Z1lzNUxDaTBrQlRRWjUzUmcxWUbSAfYBQVVfeXFMTzlFWGpfdTFoNl9FcmdYN1h3YlRYb1IzNXNKY1BoX0IwT0FjRVltRDlOWTVrU1BNM2kzQTBFOG50YWJxX3BWa3hCWHRRZk9NZjZoV2xuUHZsbWRoVURsTmVrN3ZBYXRzZkZHS0U3cXBJTUxNWEF2b1JBSjR3bU52UGZrVG45dEUwZFN1dTlLM2E4b21iSnZLcUlRSFg2OFJ4UDJsdWVqTGJWc054ZFBLeGoyekxFSWFkd0pyZWdpRUYtaE15NklxYU51d0I5VTZSd3RJeUJJdHNiUm84cUkxNVFGVV81UW9rQTM4VDYydnAxZVV5dTlB?oc=5",
+    "source": "News18",
+    "published": "2026-12-12",
+    "place_name": "Rajasthan",
+    "lat": 27.0238,
+    "lon": 74.2179
   },
   {
     "headline": "Seven-day search for escaped tiger in Tamil Nadu reaches critical stage after tranquilisation - India Today",
@@ -1317,6 +1407,15 @@
     "headline": "Gujarat's Tumb River estuary emerges as biodiversity hotspot with 10 recorded mangrove species",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWkY0TF9hTzNRczd0QVhYRi1xSkJyby1kaW1vTXpPSXkwTWhLbWM5Wm9MbUsxcHN3Mnlpa01MWXdIVmsxeEJxd2E5V3NzVmhDRTJjSzdNUG1wck5TeDlVWDF3N0lYdzBCS1UtbERuWlFXeEU1MFNnOUtibTZaMXRSRmRON0c1SGcydDVGb2hyWE4tM2U4WFhFd1V4UnBKUW1LcWtaeFlrMVNkNkdudFpNYlI1c3Y0WWZ1LVpCS1hpQjJlQjVPVVdobmhrck9tNEluX2F3cEd6TnhXUUFMY3VEWUZnTFNxclNnRnhPOC03OA?oc=5",
     "source": "ANI News",
+    "published": "2026-12-08",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "10 of Gujarat's 15 mangrove species found in one Valsad estuary, says Gir Foundation study | India News",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaVYtZHJ3Q2NRWUszOXp6ZThJZXZrdE85Y3c2SVNMeXpHYl9scFFHckV4b1pvbnUyem1sVFlmUUtLRFRmVnJ6Sm9TaTZJVGsyV1d1NmNjbVd2VTlhRVV1UHMwWnpWUTNfQ1hvOUZtRC1adkNhb0swZEJtNHVHLWxqd2JnTFJuS2tPS2JBZGgtZVhOcFhGb3d4QzRLZk80R1dwZ0NiUnNjTDh1SHVWd0k4RW5sS01WZ3BaT0FvUzVUV1ZjUUlqeEZ3NHJqZE5FazI4SkpIY3gxRGEyaE1oNE41YkRPazFyQdIB6wFBVV95cUxNQ3FBRDJPcWdFU2llTkZhMXhrV3BKc2pUSnBrbGIyME1yMkN1MXBDSWlYZWQyN253cnZMSWI1N24tc2JaVHpnUDR1c3RvUUxOZHpJYi1xUFZBcm56alZhWVlfWTM4V0FUa2tESXlvX0VfRjJvbldGd3l2NnRlZ0ZDZnRXZWtPc3Q2YVI2NmdnNTBnUE1SYS1DUDRSSXV5WDJRZkFMNmgzcTdmYWxpZVhZQlBKb0pXR2JqV2xEbElEUlZmdEh1OUZsSUNlZGJGbDRDeFZXcFc0SVI5U2g5SlFTLVJ2M1ZfRXRCbGZF?oc=5",
+    "source": "Hindustan Times",
     "published": "2026-12-08",
     "place_name": "Gujarat",
     "lat": 22.2587,
@@ -9486,6 +9585,15 @@
     "lon": 92.9376
   },
   {
+    "headline": "How IFS Officer Dr Jitendra Ramgaokar Uses AI To Protect Maharashtra Wildlife",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmdvTHh3T0c5Wm14eGo0UkJtWHV4Sks2SkZUZldhZUV4aDk5enEtU2pZd2xLbmhnajFOMXlJbTVCS0ZzUXRqeW9mbm8tdlRwb1I3YVE1WUdkaVpXVFJqRDJPSTR5VkozSU4yc0ZCSld6Z1RFQTJVdy14VzNuLV83Zg?oc=5",
+    "source": "The Logical Indian",
+    "published": "2026-10-05",
+    "place_name": "Maharashtra",
+    "lat": 19.7515,
+    "lon": 75.7139
+  },
+  {
     "headline": "Odisha has become a hub of Wildlife Poaching and Trafficking |",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0ozckw1ZHEzTThSc0dIZkFRUlB2bVdRTlByaURTWmtMRC1EYUxHa3Z1TnIyM0NuN3p0TjF0a252b0VhNm1tVGtVYjdQVjkweF83eF8wbEpQS2FLWGhCYXNhN0VQWUNiaVFHTFJLTkxWS1ktSmIzR190Z3hZRk5iRHVjcmZwaUswVkhMR3pn?oc=5",
     "source": "odishabarta.com",
@@ -12031,6 +12139,15 @@
     "place_name": "Gujarat",
     "lat": 22.2587,
     "lon": 71.1924
+  },
+  {
+    "headline": "From Forests to People: Maharashtra IFS Officer Piyusha Jagtap’s People-Centric Model of Conservation",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWI3LVpmSHhSclVONjhYZTZKcGhsTGxwdC1kLTBWRjI3UFFobXZ3eFdxOGhyeGxjT1VVSVBRdGJwcEpyRXRiamgxM1JUcDNkbTlYcV9XTFVmbG45RHMyengxVWp1TTl1RzNQdnp1dE1kbTlUeEREaU9sSFBjam1Bemx1RktnZzBMcE0yX3FlSTFNdm5mVjE0SUJqcnEydTNsV0VITUlBZ1E0S3VmQUNlSjZWa003cUg2M3FPTWVCRXE?oc=5",
+    "source": "Indian Masterminds",
+    "published": "2026-09-14",
+    "place_name": "Maharashtra",
+    "lat": 19.7515,
+    "lon": 75.7139
   },
   {
     "headline": "Young elephant ‘Durga’ from Assam to reach Madurai Meenakshi temple; activists raise concerns over transfer",
