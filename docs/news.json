@@ -1,5 +1,158 @@
 [
   {
+    "headline": "A tiger’s capture exposes fault lines in wildlife conservation and communication",
+    "url": "https://india.mongabay.com/2026/12/a-tigers-capture-exposes-fault-lines-in-wildlife-conservation-and-communication/",
+    "source": "Mongabay India",
+    "published": "2026-12-15",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Bridging ecology and engineering: KFRI and GEC Thrissur join forces to tackle environmental and societal challenges",
+    "url": "https://www.thehindu.com/news/national/kerala/bridging-ecology-and-engineering-kfri-and-gec-thrissur-join-forces-to-tackle-environmental-and-societal-challenges/article71818895.ece",
+    "source": "The Hindu",
+    "published": "2026-12-15",
+    "place_name": "Thrissur",
+    "lat": 10.5276,
+    "lon": 76.2144
+  },
+  {
+    "headline": "Activists urge Karnataka government to take measures to end human-elephant conflict permanently",
+    "url": "https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
+    "source": "The Hindu",
+    "published": "2026-12-15",
+    "place_name": "Karnataka",
+    "lat": 15.3173,
+    "lon": 75.7139
+  },
+  {
+    "headline": "Tamil Nadu Today: Plans to offer ₹10 lakh to kin of Tamils killed in Karnataka forest",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-plans-to-offer-10-lakh-to-kin-of-tamils-killed-in-karnatakaforest-august-18-2026/article71360688.ece",
+    "source": "The Hindu",
+    "published": "2026-12-15",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
+    "headline": "Assam: Endangered Indian peacock softshell turtle rescued in Dhakuakhana",
+    "url": "https://nenow.in/environment/assam-endangered-indian-peacock-softshell-turtle-rescued-in-dhakuakhana.html",
+    "source": "Northeast Now",
+    "published": "2026-12-15",
+    "place_name": "Assam",
+    "lat": 26.2006,
+    "lon": 92.9376
+  },
+  {
+    "headline": "Gujarat Sets Up 11-Member Panel to Audit National Parks and Wildlife Sanctuaries Every Quarter",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLU90OFd1djAyX3gzcFlJMXJja2o2QUdodENDSTdKZlNCXzByMTBib1BDb0s1dXVRdzJOZ3VqOE5NdGZtUWJHVXhPbUxGTW9xc2lDWnpBcGdtRVpMMGMyXzZiLWRUQ0NoVWtPVkpFbUdSYmtZa0lmT1FYS2N5c3g1UjNvVk03QWw5cFdLWTVDVVhFVnlTSkpGNnIyZ1VBa2VtMWRvdGMzQjFJMXpJQTZ3dlNuY2JPSzNHOUhxQjNiOG5nbVZXMDQwQWNoNWRYbUd4WXJMUXJQWl93V18zVWVwOUtTMVlidjh6T25n?oc=5",
+    "source": "Gujarat Samachar",
+    "published": "2026-12-15",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "Gujarat govt forms 11-member panel to improve management of national parks, wildlife sanctuaries",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU01oeEpyQmZRQkQzMnF6ZTQ4ejNnV0QxZFRGejJ6MVJySVAyUHRYSXd1VW51MnFOVGEyVFBlN1J4RE1UTW1zamMxZzYzc3ZWQ3pmT0JhbzItTUtaS05VbHpwQUdDdkQ3YkRKQXdlRkdQWmFDQ3R3OGZ3WnktaFhzNVNDazZOUy1XZG9DdjItODAyUW4wc1NEd00zeXA1LU9KRlM5aThiakxWY3p4Z0RnRTRjdVZUamdqZ0N0UVlGY3RHY2ZZa04ycUJn0gHPAUFVX3lxTE02NUYxV2RtTVIwNFQ1cWJEUmp4TjRnUWhZaHNsejdGbVZCOGpvaVpHTjNDZWVtdzJjXzFNTEVIdC1rOGp6b1VMNTQ1WG83TWt2a3p4bGUtbllQYVBST1llZ1JjN0NuODBpNGVFRTNpcTdPeXIxM2RNdDVVQTZRMDE1amtadWp4X0RSUlkzSmJJbHpmOXl3MEpGR2VLTjUzR3NJalVxMzFtSkdGODU0MmlpY2dwUHRKLW8tR1ZkU2JURXZJcGMybEQ5ZlNzQWNCTQ?oc=5",
+    "source": "ThePrint",
+    "published": "2026-12-15",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "Gujarat govt to hold quarterly reviews of national parks",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdllqZDZhS3JZT2g1UU5qZlJ2aHlLQUViVWV2OENyUy1QUUNRMXR3bUlobWFGZi05MzZjbUlWRlhDSzJJRWptNVNXNDNLdy1vWGFiM1NTclRMRm9CdUx4N2VzNGtqOXdjNU9zby14UUsyWlJMTGxNcC1vOUViemhuTDhGdTNaQXFVNXVWNmd5aXF2UVE?oc=5",
+    "source": "The News Mill",
+    "published": "2026-12-15",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "From tigress to crocodiles: Delhi zoo logs 63 animal escape incidents in 15 years",
+    "url": "https://www.hindustantimes.com/india-news/delhi-zoo-s-63-animal-escape-incidents-in-15-years-from-tigress-to-crocodiles-101797334047445.html",
+    "source": "Hindustan Times",
+    "published": "2026-12-15",
+    "place_name": "Delhi",
+    "lat": 28.7041,
+    "lon": 77.1025
+  },
+  {
+    "headline": "Another Great Indian Bustard released in Rajasthan national park dies of electrocution | India News",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY0c0LUtKeXdpZTVPQm54c1VHRHRiRHNTNDNTaW5PVkRQeDJPU2ppR2JqeEYwREhtMndQc1ZMbnVpMWVKcFJDRHV0NW5fUy1VR01WSHpiZW5HSEw3NXRLc1FOc0d1b3hBNWVPa1dxM0xqNmJsTE9xTktnOEdfTlJ5TVJoQXpmaFVUclk1V2FxVGpXWmFQUHVsTG5pMGNGYkpIOGpOYXdJQXRtX0NuQWRHSWh4bURLRXVEb0dmS1NzcU9RX3hMbldVTW4zNjh4UXFUMkxsSjFDV0FlNXo2ekU4VzE0d9IB6AFBVV95cUxQMkJXbXllY1ZQa1pXcjktQXd5MTYzQTdHWUpUM1hWX2xfM3dHT2w4Q1M1cmlKZWNFTERiSng4UzRDTUxVTkF0cTJNVHBScWljaTJsRXNYOFhYeDlqQTFZektreWd4aXFtRjBPZVg2cFFKdXcteUVYQk53SEJKcFNmNXE3dzdCd0o0eVRwUEs4UFkyTDZsWi1Qb3FfdDZUUl9hd0ZrVDgwQmtvblprX2ZXeEdGT0tFRE9HcVdiTEs1cm4taGx4M3MyeUlCTG9CdjlRbDVaQ1EyeThjQl8wUWJhcXQ5dWJWQlVX?oc=5",
+    "source": "Hindustan Times",
+    "published": "2026-12-15",
+    "place_name": "Rajasthan",
+    "lat": 27.0238,
+    "lon": 74.2179
+  },
+  {
+    "headline": "Tiger T-2505 rescued from Rajasthan village, released in Ranthambore's Talra range | Trending",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnlBNVJBNE9ndzA3ekFqQWFidWFSX3Vtak4tV1R5ZmtPRnVMWk14dnVSNzlYaVpDSmVWUlVxVjQ1RXg0TXUweTBJQmdRZkRuNVJKS1N5cFItek9yUHhRMm1Hd3o4NWVwMDBydzBjMnV1X3BJWmNKajZvdmFaZ1ZvSmFIN3NOd1Z2LXV0aXE5VnFkTkF1cEw3WC12RXBmNTFmX25jN3RvMkpEdjloNlpUTzJzcVU5TWdISjBYMnVfaTN5UElITE1iX1NuYjIybjlBMHJ0b19yaklfbkpfeWpzV1hrbVllNFphdUxGTkV30gHzAUFVX3lxTE5fYVdNRHRtNl9rQjA2VEo1dWJZcng5dUNybTRPOXVRZkdWTDl2NWRERmJGaDlVb0dVdUkxeUJwQ3lVQVJCeU9KUWVjVVlDN0g2NWdJRHZmZkwybk1jUm5YTHZTWXBHOXJzZERmbTkyNC1YMXRKd2p6VUtJTU9jN1NxaVNNWmUzYkh6YUlocUNXNV9pa1o1VTFVcTNoVzdzbUYtNG5lQTFKb1Q5Wm45RERuR2F1UUhDS011Y2N6cTc2aHRDYW5ISkhQaXZPaTM5d2JvWnppNHAxZFh4NGRqTjdhWFk3RFBpVndlYjJiUnZGbkNGcw?oc=5",
+    "source": "Hindustan Times",
+    "published": "2026-12-15",
+    "place_name": "Rajasthan",
+    "lat": 27.0238,
+    "lon": 74.2179
+  },
+  {
+    "headline": "A month after released, Great Indian Bustard dies after hitting electric solar fence in Rajasthan’s Deser",
+    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPNE9lYnZZZnFnTG5NaG9wTFN2eHBYdkFZOURaMzRwUjM1NXdsaHcyY1ZYUmF5RW5nMFFfUWxmZWYxSDNXbVRhV3VoTl9tektqQ0RTbDhRYldiZGc5QktLZVk5aEU2cDhha3VQRjlHR0lzcjZMUXNrb285bThnVktQODdyWHdTM2FIQm83WUFqRVA5TzhIMkJMTEIyT05LZEpSWWtRQTJzZ0lnREFXaEdEV2p6SEFRUFFRdkhDWWVjUUN3ekZuLTBFYVBCMDFLUEg1UnRob05Udi02eEY5NzBvYUp1M1FNU2R2Nl9YeTI0aEV0enIweW15bHFLcTg0Q3FxSUdhVlNFem9HejhrQTlHcFRYOF9ueHFaQjFnWWl3QU1JZ2tsV3A5T3pDZmt3UTgxX0MyUWE5ZEI3VV94YlJtWG5Bb2xiSS1ZSy11Z3V2RzMzMWZoeUJGRDBnMmtWdVdtVnRIRFF1eUEzWjFnRl9SSVk2MXVZU2dVRVVWdFV2dnVtaUlLeW5oUEx3NNIBkANBVV95cUxQMnBJRFZDSS1RSnNGbXhZME1EQUg5Vld4TXNaSjQyeTUzZFhqNVYwdnhZcG90ZWJKZmcwdkdvMU53bnc0MkZqMVoxWkxTZmxSLUVtRkJaclBTNVhvMmlvVmRnY0p2Z0FNQTlCdGUzRkp3dnA0NHdkZ3h6MEtRd2lYUlFKYjlOTHZhczV2WnhnS3VuMW9sZGpVdEJ0MzFZa3M5eTRSSkJ1MVRsWmI5R0ZzQnBzcHZ1TkdiSDlaUGhvR0RzS3NJNU5YMFNkTFlkRUNLTFlYSnhrd3ZGN0prVlVYb1c5Yk5fajBRZzZ5bWxxSXNrMTB3ejRjaG9HMWNjX2JHbW1iOEFHanY3dkxRbUt1bW9DTVgycXRGS080N1dWMVhaT1dTS0UzM0t6QWs0QlJDZVRtMzN6NTNXUXFyaEJ1bzlmSVVtUGNGSXQ2TjJwdUhNdTNiaURBaWw0ejZUbFNtUUlaazE5NTVOTll0dXZOSy0yOG5peS1tU1FXenk5R1RaRWhRR20yNm5DOVIxdGE1?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-15",
+    "place_name": "Rajasthan",
+    "lat": 27.0238,
+    "lon": 74.2179
+  },
+  {
+    "headline": "Lone Elephant Kills Cattle Herder in Andhra Pradesh’s Kuppam",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnozUVJ2Q0xvZUVBdDVSRlZEVWtJdUdtNzVqT2RYSWkxRlVnVE5vcWNrbnJoRjRKSUt1dTVlSU56ZkFqLTdmU1NsODQ0Ti12Y2xXbDByWTVfT2Vmc1BlVkxNVlhrV1R6MUo5LUxieElZZ0FOcXpBbTVCYjZmdVFRako4czc2RWVwUjJoZ25BMXFZbWU2NS13NHFDNXJiYmdmZFJVUkdNLTY1WGpNY3VzQWxHQ3NDdlU?oc=5",
+    "source": "Nature World News",
+    "published": "2026-12-15",
+    "place_name": "Andhra Pradesh",
+    "lat": 15.9129,
+    "lon": 79.74
+  },
+  {
+    "headline": "Arunachal Pradesh’s Biodiversity Gains Global Recognition with Discovery Of Two New Plant Species Ophiorrhiza Shidiensis And Ophiorrhiza Pemae",
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZ093Wk5DUnMtQm1jay1xNndwd0EyWTNWY2tRakQtV2I3eGllaVFMUjlRUTlOUnJfczVWcHA0TUZRbzdYeE9qSFNTTWc5NU1xOE1jTkVsRGtpLUFQLV9DRzVzRUYwSlBTbTIxdnpNbGE2ZjM1RzlCUmZKcWJvZk9GOU1zWkRlVGhmWU1fc0JGeXE4RTRYdTIyMzFsUm9DSlk3Q0RTdVB2Zms2TmZGeV9iakpSS0Y2anZ3dVg2d3hIZ3pzYkIwb2wtVzF2cG1EamxzQnMyTXFPWTR1dTFrZzk1S1JqSnlDalo5SlJyak4zSnhRLWtsUTRzNEUtZDI1bC1HbmFFbVNNR1ZXeGVjZ2dxQ3l6aGxfVjFVd29zSkdzQVUzZw?oc=5",
+    "source": "Northeast Today",
+    "published": "2026-12-15",
+    "place_name": "Arunachal Pradesh",
+    "lat": 28.218,
+    "lon": 94.7278
+  },
+  {
+    "headline": "Leopard Strays From Gandhi Sagar Sanctuary and Injures Four in Mandsaur",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0xwQXYwMEIwRm1IQTROVzlpVTBQWjZwdDhjU1BIN21EaTNrb21ZV1hhS2RJQkdDLVloTTFORl9Ua085UE5qMm43bU9UaFlYdzF5dG5wN3VnU2l1b2U0d0FtcERhZzVYOTZhWlV1LTY5M2ZLZTdGWDE2QlgwTXREbUlYNjFDWW1sUmJxanhrR3BxTG5pbnR4X2hiQ1ZESy1hNFJQc2tBN3I1QzMyajBWbXRZdkdyWGdqazVR?oc=5",
+    "source": "Nature World News",
+    "published": "2026-12-15",
+    "place_name": "Mandsaur",
+    "lat": 24.0736,
+    "lon": 75.0666
+  },
+  {
+    "headline": "Tiger \"Explorer\" Swims the Krishna River Back Into Telangana After a Week in Andhra Pradesh",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYW03YlNidXR2a3B0UXU0ZUxfSy02TzBCNTdnV2swSnRWODJkOTNVTmozSEJHX3Z0N1k5Uy1zV1RYcjZSTWd4QXNfR1h6cVVXYUwxdDh4UE9zUG9nTE04dkV3YWQ5ODMybi13aFNacXo1a1Z1bkE4SFhjb0hleGxfTmJ5ZzYwNFdEaWNoMTAwcHdYejlNMFVTUnNXaGJEQV9HRHFpcWVLWVNrdmQ5V3RjZHVlYlJ4bmNCYVh1QXU2cVB2OTlEZkpJUWZ3LXBIZFZ2?oc=5",
+    "source": "Nature World News",
+    "published": "2026-12-15",
+    "place_name": "Andhra Pradesh",
+    "lat": 15.9129,
+    "lon": 79.74
+  },
+  {
+    "headline": "Wild Elephant Kills a 19-Year-Old Woman Gathering Firewood Near Haridwar",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcG9MajNoSm5HcVpzUW83eHV2b0Y0aUpXUWR6Y0U4MUtwRnNyaDlUaXJtRlRLTXlaM2lQVEw5RmsyWnpEZkM4Q2xsclNZVHkteWVFVDlOYjNlV09WQXdUNG9MYWUzWTk0QnRrZHFIX0hmN2V0RnYtcFVCNG9Sa2RTQVYwUnozR0RlbWtNS25RTFMxQmdBb3RiYkxhNFFPSlYtRHlHX2FZNkZRbjhhc3N1bXI5Mk9BNnBvdXU5bXdFU1lyeVBlTFlNVnZ3?oc=5",
+    "source": "Nature World News",
+    "published": "2026-12-15",
+    "place_name": "Haridwar",
+    "lat": 29.9457,
+    "lon": 78.1642
+  },
+  {
     "headline": "Elephant death in Karnataka after darting raises concerns in Keralam too",
     "url": "https://www.thehindu.com/news/national/kerala/elephant-death-in-karnataka-after-darting-raises-concerns-in-keralam-too/article71810637.ece",
     "source": "The Hindu",
@@ -8917,6 +9070,15 @@
     "place_name": "Gujarat",
     "lat": 22.2587,
     "lon": 71.1924
+  },
+  {
+    "headline": "Nandankanan plans vulture breeding expansion, seeks 10 pairs from Haryana",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMGQzS2t5ZVp0WTVaSWJjRGpDSWN0REdLTU9YakZzWkQyaUI1dlRBQUFJVjNzMEtZVWlVcGNyMlY0TFk1NE1oVEVnNG1BaVdNUE5pYm1UMGZITTNtTzlpMEs2eFlSaUNnWmZIQ3QzdFNCdTMxUEV2T21vZnRvZGtuVTVrWFYyMDNiYzJ4eTJmUVUyUTlaUm5DSWEyZDFxS29IZVduT1cwd3l3TTJxRENxZ3NudkxKMmo2WjBESk51UGpLT3FKeGhKSXpDSkstUDhhUnNyLXlLbF9MMmxtaUVXWWZ3bVBVQdIB6wFBVV95cUxQTVBKQk5NejFVWkthaVZkM0luN0pqUW9KY3FrOWpEXzdIUlhZc0JCN21VR2Nlc2dlNE5OSlp1ZnJ0Y04tamtLX0xIUUFWZmlQTHJUMnFwSWZDT3RMQXlRTGR5OHJOQ1BlWVJmVWJKODZvYWV0ajJxNmpRNndvUGtVNjFxVkpRY2dQQ2k4VTFSNVJsTS1fS1BxY0FraC1oMjI5V1ZhQ2paZGdSUFdyVFI1NWd4ZnFhYl9ZRmY0WG5oSUluaHEtX01RU2JKa0h0ZEgzd3E4QlYxOXVFdU5NUVZhZ3VZSFd6d0hYU2Vj?oc=5",
+    "source": "The Times of India",
+    "published": "2026-10-12",
+    "place_name": "Nandankanan",
+    "lat": 20.38,
+    "lon": 85.78
   },
   {
     "headline": "Arunachal Pradesh Forester Takes Wildlife Education Into the Forest Through \"Classroom In the Wild\"",
@@ -32832,6 +32994,15 @@
     "lon": 79.74
   },
   {
+    "headline": "Inter-State wildlife smuggling racket busted in Odisha; 5 leopard skin seized, 7 arrested",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYlV6SUtaVzBQbmtPRl9wTFlDQko1eGRVWFV3TGYySkFMb2dwV2Z6UlZLOURDS3VtZm1ZYWVRUlFsTEhGbzBrZ0JnTS1fdmNaS0xwRnFyb01vZjhHeWlTUmFZOWNSVlR3dVpiZTRDS3NmanFzNk9PY2swU3kySG9iTHU0c3d4cTlJM3c1NEtMUFNhWmZnSW15UnJaQXV6cVhZUFJZVUpXMlFiaUNCb3RvQVdJbmdVVHpt?oc=5",
+    "source": "Kalinga TV",
+    "published": "2024-04-07",
+    "place_name": "Odisha",
+    "lat": 20.9517,
+    "lon": 85.0985
+  },
+  {
     "headline": "Over 10,000 Olive Ridley hatchlings make their way into the sea along Chennai coast",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSmNUaXY2R1ZZVWJ6NFlSR0ZqdVphcXBCUndfMl85MFFsVERhc1E3Zk82alRYazVQZ1pzQ2hhZE11X3RpdmhfZW5nWllUTlVEVXJEQmhxeENmVzgzOUxNb0U1NW93aGkxd2QxSzVuV3hlamItV2ozZGIyeWo2U0xmczlfbXppSmZYa2lmNVpXLUtiQjhwWF80eE1RcVk2eUZLcUxPZU9oU3JLTW9EMmtRa1c1QjVQbTFMMEIyc19GMExYclk5bVZKTENmbTZCU2VBV05obVd1QVFnbkp6NHd1TNIB5wFBVV95cUxNcE45YWdFeGU2T2x6elBGWnRER2Nrc0xYUkl4VWJ0eUFMT1VVYjFtSGV4WC1rd1A5dGliMWM2WHFzQ0xqdDdvdzJSLU9SYnR2cVpHd0JCTXBySHlEZUpGd3JaRFFXVzk1V09YaWdDSmxDNk1OYzdzSHhLUzlQbzFsVkZ2MXJuWDFGdzRpRDVLRTF4SlR4NmtXQVNkVUxSNnk1S0ZWcjVRNzBoZ1hRN09QZVI4R1Z5a2t3NDlJRDFMcEFoRDNaRjV6OUJ5UFBRZWV1N2N4T01PVHRMbVROUkc1Q3VMSVl1ejQ?oc=5",
     "source": "The Hindu",
@@ -35332,6 +35503,15 @@
     "place_name": "West Bengal",
     "lat": 22.9868,
     "lon": 87.855
+  },
+  {
+    "headline": "Wildlife sanctuaries in Goa offer more than required.",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwYlRtWHh4VERyaDFDaGRKbFgyY2dBdVJGZ0RrR25tMFYyQVNmU0lBVG1najVNM1J3ZkpKbnFxR0lnd1JuWlBOeHBtYjZqdDdqa2xfbGxJXzZ3TjItU2pyZWFydXc?oc=5",
+    "source": "ItsGoa",
+    "published": "2021-11-12",
+    "place_name": "Goa",
+    "lat": 15.2993,
+    "lon": 74.124
   },
   {
     "headline": "Assam plans to add 4.52 sq km to Kaziranga to protect highlands for wildlife during floods",
