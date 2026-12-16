@@ -1,5 +1,50 @@
 [
   {
+    "headline": "A new fish species adds to a northeastern river’s biodiversity records",
+    "url": "https://india.mongabay.com/2026/12/a-new-fish-species-adds-to-a-northeastern-rivers-biodiversity-records/",
+    "source": "Mongabay India",
+    "published": "2026-12-16",
+    "place_name": "Lawngtlai",
+    "lat": 22.5256,
+    "lon": 92.8984
+  },
+  {
+    "headline": "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
+    "url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-cm-inaugurates-tn-inspired-karthik-mahadeepam-ritual-on-kraunch-parvat/article71819082.ece",
+    "source": "The Hindu",
+    "published": "2026-12-16",
+    "place_name": "Uttarakhand",
+    "lat": 30.0668,
+    "lon": 79.0193
+  },
+  {
+    "headline": "Tripura snake study records 41 species, adds eight new state records",
+    "url": "https://nenow.in/north-east-news/tripura/tripura-snake-study-records-41-species-adds-eight-new-state-records.html",
+    "source": "Northeast Now",
+    "published": "2026-12-16",
+    "place_name": "Tripura",
+    "lat": 23.9408,
+    "lon": 91.9882
+  },
+  {
+    "headline": "11-member panel to review wildlife conservation in protected areas in Gujarat",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN19MOFhUS2hLRW53S2ZoRFlzNGxZdk1CeUdiNng2SDRvNy1ZYVpRRTZueUVxREZRRHA5U0JRNENYclFsQmh5cjhNcjdhRWotTUNkR21fYVpEdE45ZG1ydFN3T0JWVTlPdDhSY1BsQUY0RzUzdGtIcV9JTjRxWTlFbE9DcXlxem1zRDhLVi1NOWVTaUxFSmozTU9wS0xzNGpFazY4NzUyaTV5cWFJS1FNMUxnTDhSWlhkTTlsMkRHTkpqYjlsNXpmWE5XUEM0d2Z3VmwxUTdRVmlVVDh6Nm5CRktNUE1INklzbkHSAe8BQVVfeXFMTVlUN05MX0czSGNsbjVyTzdCUlRveEt6QjVzV0ZndXJqcmNCYVo2WEpRM2tnelRFMlB4ZVg2a3U1VVNuNTljUG9teV9kTkVLSTYzRktlWWFvOEZoLW02Y016ZlRiYThOVDVXRWpzMmdvVHBfRGZYYzFDeGdiQnJNaDA1Wk1tdG95d3hGY3JMNFZ6NEFLWlp6bTZlZXJVcEl1X1JVSlY3ZTdZNy03dTJwVnRBdkc4WWRKSkF0VDNFRE0xNDZXQ3pjUFY5OWZrVG1BT3JBRE9SNWFCWlp1dFRfQzg1T1BGTnIwNUQyOEdkZ1U?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-16",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "7-year-old male white tiger dies after multiple organ failure at Vandalur zoo in Tamil Nadu",
+    "url": "https://www.hindustantimes.com/india-news/7-year-old-male-white-tiger-dies-multiple-organ-failure-vandalur-zoo-chennai-tamil-nadu-nilavan-101797397807994.html",
+    "source": "Hindustan Times",
+    "published": "2026-12-16",
+    "place_name": "Tamil Nadu",
+    "lat": 11.1271,
+    "lon": 78.6569
+  },
+  {
     "headline": "A tiger’s capture exposes fault lines in wildlife conservation and communication",
     "url": "https://india.mongabay.com/2026/12/a-tigers-capture-exposes-fault-lines-in-wildlife-conservation-and-communication/",
     "source": "Mongabay India",
@@ -151,6 +196,24 @@
     "place_name": "Haridwar",
     "lat": 29.9457,
     "lon": 78.1642
+  },
+  {
+    "headline": "Gujarat Govt to conduct quarterly reviews of wildlife conservation in sanctuaries and national parks",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPckIyLW9TbjdDcmoycEVOdDJIQVFqbk9RVVlKMlpOWm5JSVJIN2xjOEpkQVU1a0ZCUmo3TTFHZzlPVk0wcjdCUG5lTEdUZkJEVHYza2pMek9KUjFfaFJ6NUItb1hiZXVINFc0bm1MM2FUUkxhUWRtZDEtaHN2U2ptSVZmY2VDazh4QUxMMnN3bEVfYktjRmkyQVFLNWpIYUF4elZvZ0M1dzdzb05KR09pbVhLWm45TkxseTI2X3ZKY0dEZW41RjZZc2N4SW5UREVncllQcXROQWlSaTlPaGF2NWdIU3I5bkYxeDZlOFQ2WHBmdXVMVkVlcQ?oc=5",
+    "source": "ANI News",
+    "published": "2026-12-15",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "Gujarat wildlife panel to review protected areas every quarter",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CTDBzWjFhZDlvcjYzano4dXQ1dmQyZlJDVkVsNkZXRjRUNjVINzhnNWRBTWt3RjFnNmhB?oc=5",
+    "source": "Howl.Link",
+    "published": "2026-12-15",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
   },
   {
     "headline": "Elephant death in Karnataka after darting raises concerns in Keralam too",
@@ -801,6 +864,15 @@
     "lon": 78.1642
   },
   {
+    "headline": "Maharashtra Lost 28 Tigers In 2026 To Natural Causes, Accidents, Other Factors: Minister Naik",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkFXczN4bTJaQUJhbnh0TUY2RjJDb0t4TkNqOFFvZ0pBbER4alZYSVkxRC1IUWR0V0d4dGcxZHd1RXd0WVR6RFozRWR2ZEhTcDZfaktKeHhGT3NZZnBfajh6bG1hV0RKMVBSd2Q2MGhDbm80bDFEbjZNSEZpSzlzT1pockpIbUdIaEJpTXhxdDBNT3hiME9jZDNYbEg3NVYxZVQ4N1JQcC1IS0ZOTVdDbW9fYS1iVWpwdExpUA?oc=5",
+    "source": "Mena FN",
+    "published": "2026-12-11",
+    "place_name": "Maharashtra",
+    "lat": 19.7515,
+    "lon": 75.7139
+  },
+  {
     "headline": "A national bioclimatic atlas to support ecological research",
     "url": "https://india.mongabay.com/short-article/2026/12/a-national-bioclimatic-atlas-to-support-ecological-research/",
     "source": "Mongabay India",
@@ -1384,6 +1456,15 @@
     "place_name": "Assam",
     "lat": 26.2006,
     "lon": 92.9376
+  },
+  {
+    "headline": "Day 5: Chennai’s man-eating tiger stays step ahead of officials; new clip emerges",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zc3NMdGNEY0xJWUVJN2k5bHNVdE5xUkpvWl9vbXBqaG9GVzRmamR5U204dFdoX2lDVElmRUo5WGNDRDNURTc4TS00VERNSENwa0E1Y204RVNGemE0b1pxN3lRaE5OR3NTVWdxTG5RVQ?oc=5",
+    "source": "India Today",
+    "published": "2026-12-09",
+    "place_name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
   },
   {
     "headline": "56-year-old man killed in wild elephant attack at Valparai along Keralam-Tamil Nadu border",
