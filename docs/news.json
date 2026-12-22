@@ -81,6 +81,51 @@
     "lon": 74.2179
   },
   {
+    "headline": "Karnataka seeks financial assistance from Centre to address human-elephant conflict",
+    "url": "https://www.thehindu.com/news/national/karnataka/karnataka-seeks-financial-assistance-from-centre-to-address-human-elephant-conflict/article71841116.ece",
+    "source": "The Hindu",
+    "published": "2026-12-21",
+    "place_name": "Karnataka",
+    "lat": 15.3173,
+    "lon": 75.7139
+  },
+  {
+    "headline": "Idukki Collector told to restrict forest path trek to Sabarimala based on Kerala HC directive",
+    "url": "https://www.thehindu.com/news/national/kerala/idukki-collector-told-to-restrict-forest-path-trek-to-sabarimala-based-on-kerala-hc-directive/article71841498.ece",
+    "source": "The Hindu",
+    "published": "2026-12-21",
+    "place_name": "Kerala",
+    "lat": 10.8505,
+    "lon": 76.2711
+  },
+  {
+    "headline": "CM orders EAGLE to re-open 2017 drugs case involving cine personalities",
+    "url": "https://www.thehindu.com/news/national/telangana/cm-orders-eagle-to-re-open-2017-drugs-case-involving-cine-personalities/article71841634.ece",
+    "source": "The Hindu",
+    "published": "2026-12-21",
+    "place_name": "Telangana",
+    "lat": 18.1124,
+    "lon": 79.0193
+  },
+  {
+    "headline": "Assam: Gauhati HC seeks response from govt, BTC on alleged 3,558-bigha encroachment in Manas",
+    "url": "https://nenow.in/north-east-news/assam/assam-gauhati-hc-seeks-response-from-govt-btc-on-alleged-3558-bigha-encroachment-in-manas.html",
+    "source": "Northeast Now",
+    "published": "2026-12-21",
+    "place_name": "Gauhati",
+    "lat": 26.1445,
+    "lon": 91.7362
+  },
+  {
+    "headline": "Existing Himachal Pradesh mining leases near Asan Wetland exempt from fresh clearance: Wildlife panel",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU0hPSGlSMnVKcDNmeFEzSVozNjlEUGVsWlhwZThwdnVubWkwNzlDZC03aHkxenFlU3NCZHo3a2xqSW9BamVoaU10ODJ6VS1mYVpxY1VESlItUVV6dXFHazlILV9ZYXlhR3JWOU1vd0VkZ1MwOWt0UFNWaktCNHNuUjlmN1pnSGxHa2o5NXp0NkYwWG9GZ2drRVZaeGhZMUtfNlRLWkJBRkhRRllUSlJrNGdkQXAyOGIwa1djaVI4X1dOU1BsdmtzTjBtYTh4WnUtcEk2S1FmSWHSAdwBQVVfeXFMTl9ZVWtQR2NqY0NqMjdQNFBkajMtb1BKMjBSeEpXUS13enMtUUJaXzRfQ3lsalRrcjN1TXRPaVY3clJLWkJUQm9JcHdwOHhjcjlveERHemlLa3JpVGE0aU5ra0tYRUpIb0h4X2hYOHl6WmZOMVJPbmlzVG41YjNZZ2dyM2pyTnduenFFLUJ6SGZJV2xtbjc2SGtmZnpTNnAtRHdsRFA0dkN2LXVrQU5NakJiejNod0I3dTBDOXM3UFg5aGhONUxDMWhBUHEta1poak1XZzhwZ2p1MkV2dw?oc=5",
+    "source": "The Tribune",
+    "published": "2026-12-21",
+    "place_name": "Himachal Pradesh",
+    "lat": 31.1048,
+    "lon": 77.1734
+  },
+  {
     "headline": "New fish species from Mizoram adds to northeastern river’s biodiversity records",
     "url": "https://nenow.in/environment/mizoram-a-new-fish-species-adds-to-a-northeastern-rivers-biodiversity-records.html",
     "source": "Northeast Now",
@@ -30321,6 +30366,15 @@
     "lon": 77.1667
   },
   {
+    "headline": "Orang National Park reopens for eco-tourism from October 6 - The Assam Tribune",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlMZC0yczdVcjFqeHotbEViNElUOXhvazlpYTduY3JBNFRWaS1RSXFOaU5pNDE2b3NibVdxTXRLY1MwT0duemRRN3E1SDVtTmpULWF1SVpyUjlDZDlGRlVQSnp1Mms4OEZXLV9HQVJ5WWNtckYzYWQ0bExZY2xqUGEyWThjMkdob3RiRDFoVFg3eFI1Um85ZDhJakVqZ9IBowFBVV95cUxPWkxpOTFucGVmOE84bjVXd0xWdkM5WXh0czBHUG1hN2xsWXExdXNzdGZReGhoc2Q3NVUzblFFeTFjQW5uaXJuMDdfUnNraUZ5WE9aVlo1ZEY5ZGxPSWFxTVRwSmVVRFMyVFpERmR0VDh1UTUyVEl4Y0hWaGxXaTNzMFJfOThobTA0ZEZZWl92dUVFY0kzSmo1QmF4STFUdVVlVVRr?oc=5",
+    "source": "Assam Tribune",
+    "published": "2025-10-04",
+    "place_name": "Orang National Park",
+    "lat": 26.5833,
+    "lon": 92.25
+  },
+  {
     "headline": "Madhya Pradesh's Kanha Tiger Reserve Loses 1 Tiger, 2 Female Cubs In 24 Hours",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOU1BVkNaX2NoVl9CQTZOZGNwTUdOSFdFWWNVWmtmSlI5SmJ2UU1LRDBVOHBPdC1hS1FHUXBXSWpGVGlNZHdoX2NERWh0SDJRbUVRbmhGT0RzZk1IRFVVMWh0TEVFVUV5OHVLUDJIMGt3a3FjX0VGTVVucE1xZGJsM0VhYTNEeXZlbFhGTGh5T0NDNWNIZ0JTbl8taWVHUzhZYUZteDRUQTZIRWVBTjVDVF8xYndId9IBvgFBVV95cUxQd2hIRjRxS1JmWFhMTDBELUdZMjI5eDB0Q0FYa2RURzVUd3VEZ3c1NDRNbXhOZFVZaXVqWDQwNFlDTi1Jb2ExYlQ4U05VX19GcmdVTU1OamgxbzFsVko1cERNcFlJTTJpWlNISTVER3o5YjRiWWZrZ1FCUnB0ZHdLTHMyOXNGQjE4OWhHbkR2TzVIWERRbWp1NXZndngzanFfanhMVXdOdFRmVmNhS1BCVHYxRndwU0NHb05XbXp3?oc=5",
     "source": "NDTV",
@@ -34720,6 +34774,15 @@
     "place_name": "Ramanathapuram",
     "lat": 9.3762,
     "lon": 78.8302
+  },
+  {
+    "headline": "Elephant Stabs Handler With Tusk, Kills Him In Camp In Kerala: Cops",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUi16WTFjZExQMkhub0RybURUaURDa1hRVUNndFZvRC1BUy1XeUN5NDcyOTZjclJTOUhreG1SOU5LbThMOUhYbUZvRGt6VzFOU0dVZjRfd3VaQTV3bXdUc25xNEhlb2NFQ3pDbkc4VlV6V3g2ZU8tek9nSnZGTHVTWERIR1RaMUZ4NlI0b0w3ODQ2blVhcmQ0cy1NYzBFN3VCM1R2cWRLclAtZ9IBsgFBVV95cUxONmdoTlRUQnIxdEdXMDAwTFpzMzVSb1BZc3NFSmxTMnM1ejBjMzJRTVVzTU5KY3BYdW1tRy01TTVNUUN1RnlNa0xpYjJlbEJYVDRlN29PN2lkbWVWWDVSOEFKOUlUZUpKTzRqVV9aRlN1c2t2SnZVWW1MSk91NEV1WHNIdDhTem9aYnZBSVcwWXlQNFVQX1p4bHpITVZxbVNjb0swU3NLZGFWYldZS0t1VnBn?oc=5",
+    "source": "NDTV",
+    "published": "2023-11-08",
+    "place_name": "Kerala",
+    "lat": 10.8505,
+    "lon": 76.2711
   },
   {
     "headline": "After Gir, Barda Wildlife Sanctuary proposed as second home for Asiatic lions",
