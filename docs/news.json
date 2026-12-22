@@ -54,6 +54,60 @@
     "lon": 69.8
   },
   {
+    "headline": "Mysuru develops six Miyawaki forests with 98,000 saplings",
+    "url": "https://www.thehindu.com/news/national/karnataka/mysuru-develops-six-miyawaki-forests-with-98000-saplings/article71845943.ece",
+    "source": "The Hindu",
+    "published": "2026-12-22",
+    "place_name": "Mysuru",
+    "lat": 12.2958,
+    "lon": 76.6394
+  },
+  {
+    "headline": "Urban expansion, industrial activity disrupts ecological connectivity across Assam’s Amchang-Mayong landscape",
+    "url": "https://nenow.in/environment/urban-expansion-industrial-activity-disrupts-ecological-connectivity-across-assams-amchang-mayong-landscape.html",
+    "source": "Northeast Now",
+    "published": "2026-12-22",
+    "place_name": "Assam",
+    "lat": 26.2006,
+    "lon": 92.9376
+  },
+  {
+    "headline": "How Himalayan Ibex poaching probe led to Ladakh luxury hotel owner as 'mastermind'",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNEtJUGVHRjczZjV2SFJwOHJvN2lFM2JwdEMwU1VCTjZrZWwwd2lncTlQZDhlaXBLR2llTWtCeVI5clZpcTgyTmh0MW9sT29IQ3I2clh1Uy1xUk5RZXNldndUZVhyZTVKc3Bnd19ra05yQWJYakdNVURTQzJ4UjRTMG9XS0hBMEJJcHk0a3ZtWFpZUk9CRmRDT0pHTlBETHNETjdFM3hPelAxMUduU2lUbDdJRE4tRmh0NXV1V2o5MXNzVlJmYWxNbWNkYUp0NmV0cGxkam42c1BpdnQzc2U2OGlpV05UZ9IB6wFBVV95cUxOeUhUSnIzQXhKWnpKTGFoaHJ6R0NUZnJoYjZfOWZxTUhjU3YyUUlpYTQxd3lXUlBKdHZpczdjQVF6dkFlSlhkZmZxYVN5SnI2Mnc4alNvcHh0dnNMRE9LN2tYNHdnbVpsdEx3SG1sY202OFhqcWlXeWhiM3BPTWNvcWlBd3N1WkdaLXJiMGN1VWJYaTgxck1sZ2tORElmVlNJSlc4enp5TjZJR19LMjRQaVVGSUlGOTN2elVVdUl6cUR3bkd1V2JSQnh0OGlZVVRub0FEeTVFUFlMSjYta0ZPYjhMay1Kdkcwcktz?oc=5",
+    "source": "India Today",
+    "published": "2026-12-22",
+    "place_name": "Ladakh",
+    "lat": 34.2268,
+    "lon": 77.5619
+  },
+  {
+    "headline": "Gujarat turns grasslands into lifelines for wildlife, livestock and climate",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR2xPY1d4Ulhjb1QzS0VjX1J0TFJLYWk5NkRvVDB3RWlXeGdDbXNEcTlVR1BudXRmZk5VT004WU9tdUk4YWc0d0tqMi14Uk5Mc3lnSTZSX0FXT0xOWTlzeDhvaE1vald4QnNWeWlzcnBOTUJ4Rk9WSzdBbTloaENndHp6MG1iWGVWVVpYT2ZqbDF6bjNNbmtoVWVMWHR1QkI2S0N5b3pMT1AxVldHek1EMERMU1doTHBOcDRQNXpIR2ZpOGdoRW9jTjl3UnpCTnfSAdwBQVVfeXFMTWpjME9xR0lRUE1CUlltcTR2NTdUaGhzbWxVUHh3anF4aEUyVVVCVmZlTDFJM3RTNmN6MDVEYjMydzBsdVVpdjJMNnFwUTNnTmN4Y1VyUUpKNW85aWk4bm9IZ0k3OXY4bkRuRGtKT0dQSm91TWhQYUVDbmdNYnRxRGpLTG1LV1VTcXVSMDlJOXpDOS1qR2ROTGtNUWhteW1mOXpTN2tZaWZMZ0lSVjFOSmFqV3otZk1VeEMwTlJtYU14RG96c0ZwcTFGeF9RN2lpb1dTX3B2bTlIUUxWUg?oc=5",
+    "source": "The New Indian Express",
+    "published": "2026-12-22",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
+    "headline": "Govt revises protected areas in J&K, Ladakh, Uttarakhand, lists trekking routes for foreigners",
+    "url": "https://www.hindustantimes.com/india-news/govt-revises-protected-areas-in-j-k-ladakh-uttarakhand-lists-trekking-routes-for-foreigners-101797953617533.html",
+    "source": "Hindustan Times",
+    "published": "2026-12-22",
+    "place_name": "Uttarakhand",
+    "lat": 30.0668,
+    "lon": 79.0193
+  },
+  {
+    "headline": "Chhattisgarh forest teams cover 92km on foot, remove poachers' snares in Indravati Tiger reserve",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONzlTSE00bHdMRmhwUmR6cDRyRVBJYkdwSy1CemtBSUtqNFlveGM5ajU0VGJ0YlhudGMyN19Db0dOeUFfc0tpQXV2V05SOE9nVFhmNEd5akpDRk56aGxrOWpQS01QcEJRVkgtZFI4Ym1fWWpnMWo0Y0RQZ3VRaVZjVlA3V20yWGhzRFQ0NjZEMDdHQWxYYjZCZTdjdFppUkxlZ3dpeG5ORFpIb2NGbHRwSFY1M0p4UHByb2tWaU1lcTRpcE9qLTRpMzNURThxUDd1QUprX0hlWHdlNTk3UWVNck9nSDFNUTFwa0JDSEdqNVAtaDFwMXNzUHhyeXbSAYICQVVfeXFMUGQzbmZRUFRQTkhUakRpM2xKdUlXOXFFZndTVnRaTWpkYV90NjNndWh6d08wQVNfQTE2cmRZWGZoaDEtak81UDBOcHY5VGdEbGgtMHRSUFJkZWR6TlRHOG0zSWZJOHpFOGNKMjRRMFZqMWNyNk9laVJfeWQtWGtWTzdlbFRhRXpiY2dESGJYb3ZYSlRUZ3U5TzBZRS1PR2h1enVWdnNYUTZUNm1Pd09oMFNSMnl5TWNyQnFpZlZ4RnczWGVfNkc1ajFVeEFDNXZWNU9KMlpnZXBjcWZ0clVSaVlTSklYT2NnMmNfMjdINEp5ZXgwdnlBTmZocVNQUmlfSHVB?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-22",
+    "place_name": "Indravati Tiger Reserve",
+    "lat": 19.0667,
+    "lon": 81.2167
+  },
+  {
     "headline": "Existing Himachal Pradesh mining leases near Asan Wetland exempt from fresh clearance: Wildlife panel",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU0VrOTV1WHpwbG1UalBxdHp0OEdNYW5KT29BcW9MRmt3MkI4VVlHcDkxUHA3U2VhQkFOREZXSmR5OUlmTDJYRXdhS1lNUWZXVWw5VE5QYTFJUE1wMmxUU0d0U3EtVHBfbHZkZnRYWEtsZG02bVAzNWZpeVJ1dXlOMVhrZU9acy1peXFpNDEwT3gzbVNoTnBqTVJ5cFJFZWEtVVd1ak91dGVqbnpGTWZXelNaeU1pWUh4M2dnUWJ4cVlaODdWbXVpV2VFV3R6RHNEQ3NoSlljaGxqclpIZWtUNFZlcGlXQTBfcHRXbGZhM2Rfa2RvUzhTYtIB-AFBVV95cUxNU0VrOTV1WHpwbG1UalBxdHp0OEdNYW5KT29BcW9MRmt3MkI4VVlHcDkxUHA3U2VhQkFOREZXSmR5OUlmTDJYRXdhS1lNUWZXVWw5VE5QYTFJUE1wMmxUU0d0U3EtVHBfbHZkZnRYWEtsZG02bVAzNWZpeVJ1dXlOMVhrZU9acy1peXFpNDEwT3gzbVNoTnBqTVJ5cFJFZWEtVVd1ak91dGVqbnpGTWZXelNaeU1pWUh4M2dnUWJ4cVlaODdWbXVpV2VFV3R6RHNEQ3NoSlljaGxqclpIZWtUNFZlcGlXQTBfcHRXbGZhM2Rfa2RvUzhTYg?oc=5",
     "source": "The Tribune",
@@ -18637,6 +18691,15 @@
     "place_name": "Andhra Pradesh",
     "lat": 15.9129,
     "lon": 79.74
+  },
+  {
+    "headline": "Video Captures Rare Moment Tigress Leads Three Cubs At Tadoba Reserve: \"Completely Mesmerised\"",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcDJRVmlVWmV2WXlIeVdOWnYzclJkRTZrc0pNM21CaW1PbTJnd2txczBmbGtKQlBVVTdnX1Q5SEpRSThQSi00Q3pwWVFEdGliYVllRTFUWjlKTF9YcHBKc3hpLWJwR2dtQVlvS0p4Tl81LUR6UnlRQWQ4OTdELUVtaTRZOWxubzZGQmp1dm9JMUhDTElvQzhwOVViTzV0T3FvWGZyNmNmOVZ0TkNQQ2czVXg1YWZqNk5aaV85Y2ppaGphUzg1ZHdWcVJDc1luYV9pakFMWkxsQWlnZw?oc=5",
+    "source": "NDTV",
+    "published": "2026-08-03",
+    "place_name": "Tadoba",
+    "lat": 20.2333,
+    "lon": 79.3833
   },
   {
     "headline": "J&K speeds up FRA implementation; warns Forest Dept. against eviction notices",
