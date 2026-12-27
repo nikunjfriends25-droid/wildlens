@@ -18,6 +18,24 @@
     "lon": 85.2799
   },
   {
+    "headline": "Elephant killed as train hits herd fighting on tracks in Jharkhand",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY1ZORy0wMUFGLWtoTFFVb01XaWtLX0tXOFItb3ZtZ3Ewai1WY2thRk5ITFEzMHZsdzJqNHN3VjRadDhFaXRqRVcwV0ZMeFd3WjR0eUtXbFVSWFJKbC0zWkVFeHBOSnpUYl9kUnlrdE4wYlRHbjFpSlNVYXpqV3VyYmNxUjBXNGk4cWZzTWgtZm9vUUpsMlhncVlFZUw0ZmIwNTI5bjVnc2tPWnpkbHRkUEZZSlc4MG43QWhYM3FLdzUzTVh2c05sVDZWVHZMYUR6NktN0gHTAUFVX3lxTE5jVk5HLTAxQUYta2hMUVVvTVdpa0tfS1c4Ui1vdm1ncTBqLVZja2FGTkhMUTMwdmx3Mmo0c3dWNFp0OEVpdGpFVzBXRkx4V3daNHR5S1dsVVJYUkpsLTNaRUV4cE5KelRiX2RSeWt0TjBiVEduMWlKU1VhempXdXJiY3FSMFc0aThxZnNNaC1mb29RSmwyWGdxWUVlTDRmYjA1MjluNWdza09aemRsdGRQRllKVzgwbjdBaFgzcUt3NTNNWHZzTmxUNlZUdkxhRHo2S00?oc=5",
+    "source": "India Today",
+    "published": "2026-12-27",
+    "place_name": "Jharkhand",
+    "lat": 23.6102,
+    "lon": 85.2799
+  },
+  {
+    "headline": "Tourists gridlock Jaipur; hotels in Ranthambore, Jaisalmer fully booked: Lakhs of devotees flock to Khatu S...",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnFySko2SVYtOG9sNllHbm9kTmszQjNQYXNWa21kUnphVUpIa0FXc1EyNHUxakNEYjM0b3dKTC1UMjRyR1d0MkZrNi1MRVZzOW1JVUFheHYycFJCX3c3bldPRmRZMkhldEgwNmZBQTBrNi1pVXg3UVlvY3h5SEs2el81R0hiWmo3OVVmZFh2NHQ2dzM2aEVZenNwT2JvaXVUc1NGaXhoajJmaGZKVi12LXByNERwUGpCSGxGeTd30gHDAUFVX3lxTFBUWjBlMHpDOGJETlQ4UUNqTHZGVEw0YmhLLXlrMW1vZ0RVamtLNDJrV3JsTUJpZzRqWmN3WFdveHdNeU50ZWgycUZmQ1huREZCZGd4TGkyQjlKVlZKa3RjSlp6MDBndGNlQ3B2RUZlVGY0UGFuUXBobWxiY0RhcHpOSVRFWXRNUWVDWm80QUhhS192NzBjdTFxNzRaUVpVbkR6X2drOFBRTE85SkFkREYtUHZpdGVYemg0NnN3empRMEZ6cw?oc=5",
+    "source": "Bhaskar English",
+    "published": "2026-12-27",
+    "place_name": "Jaisalmer",
+    "lat": 26.9157,
+    "lon": 70.9083
+  },
+  {
     "headline": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
     "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
     "source": "The Hindu",
@@ -2310,6 +2328,15 @@
     "published": "2026-12-11",
     "place_name": "Karnataka",
     "lat": 15.3173,
+    "lon": 75.7139
+  },
+  {
+    "headline": "Maharashtra lost 28 tigers in 2026 to natural causes, accidents, other factors: Minister Naik",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFRFUEE5YTE4SS03OFdXTl83V2Z3QUFmQ2ZjSkZBaGYwTlo0UGZ1a24xbEFHR1lESXQtWXhQSnRFaEJnR3BGQ0JpcGxIYzJ6S3V4WFM5eTdvY2N2Z0tmTE9VeVg4eDdEZFdyZmEwcHdqZXhyeHZoWm9FNVhqemZQX2Y5OFBEbWQ3X0UtWmFGSUJQRmFyUzV3Vl9aSEEzX18xcTVTOVl4Q0p4dFJUZ2c4aUJyNXJMZm84SkdQQUhpZzVwSXJVTkE?oc=5",
+    "source": "Bilkul Online",
+    "published": "2026-12-11",
+    "place_name": "Maharashtra",
+    "lat": 19.7515,
     "lon": 75.7139
   },
   {
@@ -38379,6 +38406,15 @@
     "headline": "In A First, Odisha Forest Officer Bags UN's Asia Environmental Enforcement Award",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbHFMZnFPcGFieTBGV1U5Q3JwSm1HWEJDbUIwMU9icDBJVGxJUW5OVXg4T2VJVkhqNmE4bEdUMHJYZm5UNm1pOU1WRVhPUWdMaUlkdHBMVWtBSER6MXplOHlqTEw1cjFJVGFPTkdURjRIeWk2UEh0QjlPUjBvNUoxZml1cDZ4bHNkcVBWVGpUQ3VNdWJUbmhtVlh2V2VwQTNrZ1lXOFZKTDFSQjUxd1FENzdjTFV4anZT0gG-AUFVX3lxTE02SDVGVGdhNzh0VnN1V0djWWJYNHdRSm1iRXJCNXYxRzM4bC1EMkxnY3VxWnlfcjZYQkNISW51eGRETjBXMUpEdFpVZ3FGM0xHMTAteUVoTXM1UnlQeGkzRlk0QWNkWDBQalM5dEg3bjRfdW5yazViZHBWMW53LVA5Y08xVDFIZ2l4bktRSnQ2a0Y2dmFvVjZZaGt4Yy1nNzFIX3B2SFkzT2tvaHQ4eFRjSVBwS3gzcnlVU29FZnc?oc=5",
     "source": "Odisha TV",
+    "published": "2021-02-07",
+    "place_name": "Odisha",
+    "lat": 20.9517,
+    "lon": 85.0985
+  },
+  {
+    "headline": "Odisha Forest Officer Susmita Lenka Receives UN Award; Vows To End Pangolin Smuggling",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmp0SHBpZVNiS1pTaDVqMXk1V1Rta21lNDZPRG5UMGktcFM2VThqYzh0LTFhQms4bnJaWjhOYks5LUJQX00xUjJyYWh0Y1NJc3ZCbm9YM3M1ZTB1TC1CeFROYVA3SVluOXkwZ3hNOUg2RzlBUVAtbjVGaTRuLVJOd0FhTzdqNVAybC1IRGliNVVwa0tuM3NOSnIwR0REUElHa1Y5S1RybkVGMS13WVHSAbMBQVVfeXFMT2NkSXVLQU5RaldZMk9ZTkRNcTJ4SUJwYkh1bWJmTEtmMUFsRjRxT3diZlRZOVFnX0xYWWpkOUQ1aC1UbGZQc0g2b0VwOWEwQmtvTnI0MlBKNm1LcGpoYm52RjlnUU82TmxCb09wdGR5Mlp1NlNSVjAyYkVlNEhXclRxeGVZOUJ6S2VsdXh4MWgtbkN1cnM5am1DX2hUcXV1blJNcXdUTXZqbU5ReTJ2bGtXSXc?oc=5",
+    "source": "Odisha Bytes",
     "published": "2021-02-07",
     "place_name": "Odisha",
     "lat": 20.9517,
