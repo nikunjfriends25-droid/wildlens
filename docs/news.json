@@ -1,5 +1,59 @@
 [
   {
+    "headline": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+    "url": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece",
+    "source": "The Hindu",
+    "published": "2026-12-31",
+    "place_name": "Jammu and Kashmir",
+    "lat": 33.7782,
+    "lon": 76.5762
+  },
+  {
+    "headline": "‘Operation Spider’ to check smuggling of ganja and synthetic drugs in Andhra Pradesh",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/operation-spider-to-check-smuggling-of-ganja-and-synthetic-drugs-in-andhra-pradesh/article71873416.ece",
+    "source": "The Hindu",
+    "published": "2026-12-31",
+    "place_name": "Andhra Pradesh",
+    "lat": 15.9129,
+    "lon": 79.74
+  },
+  {
+    "headline": "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
+    "url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-governors-intervention-clears-long-pending-dues-of-corbett-safari-operators/article71873884.ece",
+    "source": "The Hindu",
+    "published": "2026-12-31",
+    "place_name": "Uttarakhand",
+    "lat": 30.0668,
+    "lon": 79.0193
+  },
+  {
+    "headline": "Royal Bengal Tiger spotted in Jangalmahal region, movement captured by camera trap",
+    "url": "https://www.thehindu.com/news/national/west-bengal/royal-bengal-tiger-spotted-in-jangalmahal-region-movement-captured-by-camera-trap/article71872768.ece",
+    "source": "The Hindu",
+    "published": "2026-12-31",
+    "place_name": "Odisha",
+    "lat": 20.9517,
+    "lon": 85.0985
+  },
+  {
+    "headline": "Preparations under way for the Ahmedabad International Flower Show 2027, themed on Gujarat’s rich cultural heritage and marine biodiversity, at the Sabarmati Riverfront Event Centre in Ahmedabad on Wednesday. (PTI)",
+    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNREwzUFQ1a19ycm5WRWdSOU00QjVDZW1TNERZeXhydnpZWDdFcXJwNzVWRXVvRlBUT2JmT0ZGU1pNVDBEQVAwa18zc0hIT0gwOUdtQXZsQmtTTy11QkNwcEtkcGFMTGFoZVZRY3dXT2xiMS1pOWpkU2dZN2FiVFNXTnh5NVpVMjZBQXZ2S0F6NGRucGpSX0hmWGtEV2hoVHV1OW5zWmtQOWhsa2h2aFRPaEstMTFFNnB4UHhvdzM2YVBiNzFRcHNUVVloUV9KVWxPbGRULVQ3WjZHOHI5eDRGdUhmenpNNk9fbzY3VjJvWlJESXhGd1BueDVjNVpHN2xrMEl5NWJhY1hYQUNLVkx2VXpVaUhUU21pRnpQbzRjTFlSSDdKQkhTekRSakhWdEVkMzF2ZllIMVpuS2l4VGhDWTJRU19NaFV0YVU4UGpB?oc=5",
+    "source": "The Shillong Times",
+    "published": "2026-12-31",
+    "place_name": "Ahmedabad",
+    "lat": 23.0225,
+    "lon": 72.5714
+  },
+  {
+    "headline": "Gujarat’s Banni grasslands likely to welcome 12 new African cheetahs in 2027",
+    "url": "https://www.hindustantimes.com/india-news/gujarats-banni-grasslands-likely-to-welcome-12-new-african-cheetahs-in-2027-101798683142749.html",
+    "source": "Hindustan Times",
+    "published": "2026-12-31",
+    "place_name": "Gujarat",
+    "lat": 22.2587,
+    "lon": 71.1924
+  },
+  {
     "headline": "A flash of violet in Assam’s forests: Rare vulnerable fungus recorded in Northeast for the first time",
     "url": "https://nenow.in/north-east-news/assam/a-flash-of-violet-in-assams-forests-rare-vulnerable-fungus-recorded-in-northeast-for-the-first-time.html",
     "source": "Northeast Now",
@@ -11707,6 +11761,15 @@
     "place_name": "Gujarat",
     "lat": 22.2587,
     "lon": 71.1924
+  },
+  {
+    "headline": "Meghalaya deploys 161 camera traps to map elusive small cats, mammals",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdFUtSkk2bUNCMjBEel9IanJmSzl3elBaNGtYREhMTVVJYkhUaVFHYUNKYlBEbUVSckFnbWVJOUVUaUtsbmJlTGRqRmYtY2xKUWU0cXllZ3dHWjdrU1cwalRxX0V4T2J5OTdaNldjZGcyWnhsRExRSHJTUnpKRWsxcDMtUHNyaWpRb216YnhSaFhiQ09CZ3YtQVBkTzRsdTViMGQwWnM1Rm5iYmZ6TzU4emhVSHJ4c25NcnFub1o1ajFTZS00RlUwc1o4QdIB0AFBVV95cUxNYllId1JKVDVfVnRkR2hpOE94OVVPcUVrSktwNHdRS0J0N0FFMmh2N1Z5aWN2emlTUWpnMmU4OVY3THItMmtVeGtzUlRURE1sWWdUZ2E0Q1FrS1FsZU9OUUJDS3M4YUdrTmtJWmhPNnA5T2NRUFNFRDk3ZDRpaWxKQ25ZTnJHenVmcmxJMk4xYmVoeDRnUW9WU3ZwNTRyYjVEdjlVMGpVeW00dmxPdFROSlVtbklieFlNWEVldjdhMG54RWRPZGNZa2VKUmVsTzIz?oc=5",
+    "source": "India Today NE",
+    "published": "2026-10-06",
+    "place_name": "Meghalaya",
+    "lat": 25.467,
+    "lon": 91.3662
   },
   {
     "headline": "From the edge of extinction, two captive-bred Great Indian Bustards released into wild in Rajasthan",
@@ -29239,6 +29302,15 @@
     "place_name": "Tamil Nadu",
     "lat": 11.1271,
     "lon": 78.6569
+  },
+  {
+    "headline": "Nagaland: United Sangtam Likhum Pumji imposes complete ban on pangolin hunting in state",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXpjMHhfZmQ4UnpuSExsNUc1bUtSODd0Q2RaTWh2ZTVmMGR4cFdTZ3RSOW9wMmlmVlB2NTJDdGNSeXRCTFE3a1J2Q1c0aDhXOXNCTFYwak9qdzh0RldjbFdSRWw4SUdFa1lzVjRuY3BvZldJUDJEUVpycndXZEVMeVVybTk2REhrN0JibE1PUTY1TmRCSFoyalVLRDNyM3pSV0VseG1YQng3dGplTUVyX0NoTGZTemdHZFFnOUJqZmNNMmdoWlZObGQ3cWd2bG9lS2RMcEhpYzB3QXh2NnhBTjdn0gHnAUFVX3lxTE9XNWNCSmhwMWliUXkxMlZhLXFZRXhWN083MzAtdm1oWjlfUUhoclVFX0Fpcm9tZzBqQzdmQkZmTnZPOGJ3ZVBwMkd2V2U5YmYyb3ZEbUY4c3J3ZThQSFdKZE1uUnRTOTV2M0tYZkFCa1JIN1B1MEs3TVRVMURGOERBbV9sMnVmZGpvRGtpSzFLUUVpVUN0WURSNFYxNC04VzNTek1mTVZabVp1blJWZGxFd0tNVFpHT3J0ajl5dlNpd0NfaktzdFVyNDJrWWFIaFFVbUtrNjRGU1dtYUdHUW0wWmpmMG5LYw?oc=5",
+    "source": "India Today NE",
+    "published": "2026-02-11",
+    "place_name": "Nagaland",
+    "lat": 26.1584,
+    "lon": 94.5624
   },
   {
     "headline": "Released vultures draw wild counterparts back to Melghat in Maharashtra: Wildlife expert",
